@@ -1,89 +1,23 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Gourmet Delights - Restaurante de Alta Cocina</title>
-    <meta name="description" content="Disfruta de una experiencia culinaria excepcional en Gourmet Delights, restaurante de alta cocina en Lima.">
-    <meta name="keywords" content="restaurante, alta cocina, gourmet, lima">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="style.css">
-    <!-- Google Analytics -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
-    <script>
-        window.dataLayer = window.dataLayer || [];
-        function gtag(){dataLayer.push(arguments);}
-        gtag('js', new Date());
-        gtag('config', 'G-XXXXXXXXXX');
-    </script>
-    <!-- EmailJS -->
-    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Demo · ZyvexWeb</title>
+  <meta name="description" content="Demo profesional creada por ZyvexWeb.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Fraunces:opsz,wght@9..144,500;9..144,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-    <header>
-        <nav>
-            <div class="logo">Gourmet Delights</div>
-            <ul>
-                <li><a href="#home">Inicio</a></li>
-                <li><a href="#services">Servicios</a></li>
-                <li><a href="#contact">Contacto</a></li>
-            </ul>
-        </nav>
-    </header>
-    <section id="home" class="hero">
-        <div class="hero-content">
-            <h1>Bienvenidos a Gourmet Delights</h1>
-            <p>Experiencia culinaria de alta calidad en el corazón de Lima.</p>
-            <a href="#services" class="cta-button">Ver Servicios</a>
-        </div>
-    </section>
-    <section id="services" class="services-section">
-        <h2>Nuestros Servicios</h2>
-        <div class="services-grid">
-            <div class="service-card">
-                <i class="fas fa-utensils"></i>
-                <h3>Menú Degustación</h3>
-                <p>Una experiencia gastronómica única con platos elaborados por nuestros chefs.</p>
-            </div>
-            <div class="service-card">
-                <i class="fas fa-calendar-alt"></i>
-                <h3>Reservaciones</h3>
-                <p>Reserva tu mesa para una cena inolvidable.</p>
-            </div>
-            <div class="service-card">
-                <i class="fas fa-wine-glass"></i>
-                <h3>Vinos Selectos</h3>
-                <p>Una carta de vinos premium para acompañar tus platos.</p>
-            </div>
-            <div class="service-card">
-                <i class="fas fa-birthday-cake"></i>
-                <h3>Eventos Especiales</h3>
-                <p>Celebraciones y eventos corporativos en un ambiente elegante.</p>
-            </div>
-        </div>
-    </section>
-    <section id="contact" class="contact-section">
-        <h2>Contáctanos</h2>
-        <div class="contact-content">
-            <form id="contact-form">
-                <input type="text" name="name" placeholder="Nombre" required>
-                <input type="email" name="email" placeholder="Email" required>
-                <input type="tel" name="phone" placeholder="Teléfono" required>
-                <textarea name="message" placeholder="Mensaje" required></textarea>
-                <button type="submit">Enviar</button>
-            </form>
-            <div class="map-container">
-                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3901.123456789!2d-77.0428!3d-12.0464!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTLCsDAyJzQ3LjAiUyA3N8KwMDInMzQuMiJX!5e0!3m2!1ses!2spe!4v1234567890" allowfullscreen="" loading="lazy"></iframe>
-            </div>
-        </div>
-        <a href="https://wa.me/51927066453?text=Hola, quiero hacer una reservación en Gourmet Delights" class="whatsapp-button">Reservar por WhatsApp</a>
-    </section>
-    <footer>
-        <p>&copy; 2025 Gourmet Delights. Todos los derechos reservados.</p>
-    </footer>
-    <script src="script.js"></script>
+  <header class="nav" id="nav"></header>
+  <main id="app"></main>
+  <footer class="footer" id="footer"></footer>
+  <a class="wa-float" id="waFloat" target="_blank" rel="noopener" aria-label="Escribir por WhatsApp">
+    <svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor"><path d="M17.5 14.4c-.3-.2-1.7-.8-2-.9-.3-.1-.5-.2-.7.2-.2.3-.7.9-.9 1.1-.2.2-.3.2-.6.1-.3-.2-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6.1-.1.3-.3.4-.5.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5-.1-.2-.7-1.6-.9-2.2-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.4s1.1 2.8 1.2 3c.2.2 2.1 3.3 5.1 4.6.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.7-.7 2-1.4.2-.7.2-1.2.2-1.4-.1-.1-.3-.2-.6-.3zM12 2a10 10 0 0 0-8.6 15l-1.3 4.8 4.9-1.3A10 10 0 1 0 12 2zm0 18.3c-1.5 0-3-.4-4.3-1.2l-.3-.2-2.9.8.8-2.8-.2-.3A8.3 8.3 0 1 1 12 20.3z"/></svg>
+  </a>
+  <script src="js/config.js"></script>
+  <script src="js/engine.js"></script>
 </body>
 </html>
